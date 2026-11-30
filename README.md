@@ -1,4 +1,4 @@
-# 🐍 Python Practice Projects
+#  Python Practice Projects
 
 A growing collection of Python scripts and mini-projects built to practice core programming concepts, logic building, and problem-solving.
 
