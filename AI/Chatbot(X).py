@@ -10,4 +10,5 @@ response = client.chat.completions.create(
     input=question
 )
 
+# Generate the response of the AI to the User
 print("AI:", response.choices[0].message)
