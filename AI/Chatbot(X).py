@@ -1,3 +1,4 @@
+# import the OpenAI from OpenAI
 from openai import OpenAI
 client = OpenAI()
 
