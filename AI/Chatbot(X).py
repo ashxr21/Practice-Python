@@ -1,3 +1,5 @@
+# * This AI chatbot is not completed yet since there is no API key
+
 # import the OpenAI from OpenAI
 from openai import OpenAI
 client = OpenAI()
