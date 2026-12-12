@@ -1,6 +1,5 @@
 #* Step 1: Print the Fight Introduction
 #* Use print() to display the welcome banner ("Welcome to the Amazing Fighting Championship!").
-#* Use a multi-line print("""...""") statement to explain the rules: 5 rounds in the Lightweight division, 
 #* decided either by the judges' scorecards or by knockout if a fighter's health drops to 5 or below.
 
 #* Step 2: Set Up Fighters, Health, Scores, and Rounds
