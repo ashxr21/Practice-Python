@@ -35,10 +35,10 @@
 # TODO: Use an if / elif / else check comparing fighter1_score and fighter2_score to declare fightername1 the winner, fightername2 the winner, or a draw.
 
 
-print("Welcome to the Amazing Fighting Championship!")
-print("""This bout is 5 rounds in the Lightweight division, 
-        and the winner will be determined by the judges' scorecards,
-        or by a knockout if one fighter's health drops to 5 or below.""")
+print("\tWelcome to the Amazing Fighting Championship!🤼🥊🥋")
+print("\n\tThis bout is 5 rounds in the Lightweight division,⚖️")
+print("\tand the winner will be determined by the judges' scorecards,")
+print("\tor by a knockout if one fighter's health drops to 5 or below.\n")
 
 fightername1 = input("Enter the name of the first fighter: ")
 fightername2 = input("Enter the name of the second fighter: ")
@@ -57,16 +57,16 @@ for round in rounds:
     print(f"{fightername2} health: {fighter2health}")
 
     if fighter1health <= 5:
-        print(f"After {round}s!, the referee calls a stop to this contest, for your winner via KNOCKOUUTT!! {fightername2}!!")
+        print(f"After Round {round}/s!, the referee calls a stop to this contest, for your winner via KNOCKOUUTT!! {fightername2}!!")
         break
     elif fighter2health <= 5:
-        print(f"After {round}s!, the referee calls a stop to this contest, for your winner via KNOCKOUUTT!! {fightername1}!!")
+        print(f"After Round {round}/s!, the referee calls a stop to this contest, for your winner via KNOCKOUUTT!! {fightername1}!!")
         break
     elif fighter1health < fighter2health:
-        print(f"{fightername2} wins {round}!")
+        print(f"{fightername2} wins Round {round}!")
         print(f"The judges have it 0-1 in favor of {fightername2}!")
         print(f"{fightername1} is losing!")
     elif fighter2health < fighter1health:
-        print(f"{fightername1} wins {round}!")
+        print(f"{fightername1} wins Round {round}!")
         print(f"The judges have it 1-0 in favor of {fightername1}!")
         print(f"{fightername2} is losing!")
