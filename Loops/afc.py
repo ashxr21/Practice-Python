@@ -43,6 +43,8 @@ fightername1 = input("Enter the name of the first fighter: ")
 fightername2 = input("Enter the name of the second fighter: ")
 fighter1health = 100
 fighter2health = 100
+fighter1_score = 0
+fighter2_score = 0
 rounds = (1, 2, 3, 4, 5)
 
 
@@ -55,17 +57,35 @@ for round in rounds:
     print(f"{fightername1} health: {fighter1health}")
     print(f"{fightername2} health: {fighter2health}")
 
+    #* Check for knockouts first
     if fighter1health <= 5:
         print(f"After Round {round}/s!, the referee calls a stop to this contest, for your winner via KNOCKOUUTT!! {fightername2}!!")
         break
     elif fighter2health <= 5:
         print(f"After Round {round}/s!, the referee calls a stop to this contest, for your winner via KNOCKOUUTT!! {fightername1}!!")
         break
-    elif fighter1health < fighter2health:
-        print(f"{fightername2} wins Round {round}!")
-        print(f"The judges have it 0-1 in favor of {fightername2}!")
-        print(f"{fightername1} is losing!")
-    elif fighter2health < fighter1health:
+
+    #* Judge scoring based on who took less damage in this round
+    if damage1 < damage2:
+        fighter1_score += 10
+        fighter2_score += 9
         print(f"{fightername1} wins Round {round}!")
-        print(f"The judges have it 1-0 in favor of {fightername1}!")
-        print(f"{fightername2} is losing!")
+    elif damage2 < damage1:
+        fighter2_score += 10
+        fighter1_score += 9
+        print(f"{fightername2} wins Round {round}!")
+    else:
+        fighter1_score += 10
+        fighter2_score += 10
+        print(f"Round {round} is a 10-10 draw!")
+
+print(f"Judges' live scorecard: {fightername1} : {fighter1_score} - {fightername2} : {fighter2_score}")
+
+#* Runs only if there was no knockout and all 5 rounds were completed
+print("\nAfter 5 rounds, We go to the judges scorecards for the decision")
+print(f"The judges scored the contest: {fighter1_score} - {fighter2_score}")
+print("Your winner via unanimous decision......", end="")
+if fighter1_score > fighter2_score:
+    print(f"\n{fightername1}!!")
+elif fighter2_score > fighter1_score:
+    print(f"\n{fightername2}!!")
