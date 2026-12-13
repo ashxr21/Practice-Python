@@ -20,18 +20,18 @@
 #* elif condition: If fighter2health <= 5, print the referee stoppage announcement naming fightername1 as the knockout winner, then use break to end the loop immediately.
 
 
-#TODO:Step 5: Score the Round for the Judges
-#TODO:If neither fighter was knocked out, compare damage1 and damage2 to see who took less damage in that specific round:
-#TODO:if damage1 < damage2: Add 10 to fighter1_score, add 9 to fighter2_score, and print that fightername1 wins the round.
-#TODO:elif damage2 < damage1: Add 10 to fighter2_score, add 9 to fighter1_score, and print that fightername2 wins the round.
-#TODO:else: Add 10 to both fighter1_score and fighter2_score, and print that the round is a 10-10 draw.
-#TODO:Print the updated live scorecard using {fighter1_score} and {fighter2_score}.
+#* Step 5: Score the Round for the Judges
+#* If neither fighter was knocked out, compare damage1 and damage2 to see who took less damage in that specific round:
+#* if damage1 < damage2: Add 10 to fighter1_score, add 9 to fighter2_score, and print that fightername1 wins the round.
+#* elif damage2 < damage1: Add 10 to fighter2_score, add 9 to fighter1_score, and print that fightername2 wins the round.
+#* else: Add 10 to both fighter1_score and fighter2_score, and print that the round is a 10-10 draw.
+#* Print the updated live scorecard using {fighter1_score} and {fighter2_score}.
 
 
-# TODO: Step 6: Announce the Final Decision with for ... else
-# TODO: Align an else: block with the for loop (not indented inside it). This block runs only if all 5 rounds finish without hitting break.
-# TODO: Print the final scorecard totals for both fighters.
-# TODO: Use an if / elif / else check comparing fighter1_score and fighter2_score to declare fightername1 the winner, fightername2 the winner, or a draw.
+#* Step 6: Announce the Final Decision with for ... else
+#* Align an else: block with the for loop (not indented inside it). This block runs only if all 5 rounds finish without hitting break.
+#* Print the final scorecard totals for both fighters.
+#* Use an if / elif / else check comparing fighter1_score and fighter2_score to declare fightername1 the winner, fightername2 the winner, or a draw.
 
 
 print("\tWelcome to the Amazing Fighting Championship!🤼🥊🥋")
