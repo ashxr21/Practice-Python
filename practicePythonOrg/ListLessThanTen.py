@@ -1,7 +1,7 @@
 #* Take a list, and write a program that prints out all the elements of the list that are less than 5.
 
 
-numbers = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89]
+numbers = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 95, 114]
 
 for number in numbers:
     if number < 5:
@@ -15,7 +15,7 @@ for number in numbers:
 #*       from the original list a that are smaller than that number given by the user.
 
 #* Number 1 Solution:
-list1 = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89]
+list1 = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 95, 114]
 list2 = []
 
 for num in list1:
@@ -27,12 +27,12 @@ print(list2)
 
 
 #* Number 2 Solution:
-numbers = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89]
+numbers = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 95, 114]
 print([num for num in numbers if num < 5])
 
 
 #* Number 3 Solution:
-numbers = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89]
+numbers = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 95, 114]
 
 limit = int(input("Enter a number: "))
 print([num for num in numbers if num < limit])
