@@ -63,4 +63,15 @@ for email in emails:
         break  # Stop processing further emails due to security concern
     print(f"Processing email: {email}")
 
-    
+
+#* Python Challenge 4 - Check whether any file name appears more than once in the list of files, 
+#* Print "Duplicate Found" if duplicate exist and otherwise print "All files are unique"
+
+file_list = ["report.csv", "data.xlsx", "summary.docx", "report.csv", "data.csv"]
+
+for file in file_list:
+    if file_list.count(file) > 1:
+        print("Duplicate Found")
+        break  # Stop processing further files due to duplicate found
+else:
+    print("All files are unique")
