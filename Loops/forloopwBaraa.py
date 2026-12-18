@@ -14,6 +14,25 @@ for i in range(10, 0, -1):
 for i in range(1, 7):
     print("*" * i)
 
+#*For - else statement - It is used in conjunction with a for loop to specify a block of code that should be executed when the loop completes normally, without encountering a break statement.
+#todo: Task - Check for missing names in a list 
+names = ["John", "Jane", "Asher", "Jack", "Jill"]
+for name in names:
+    if name is None:
+        print("Missing name detected.")
+        break  # Stop processing further names due to missing data
+else:
+    print("All names are present.")
+
+#todo: Task - Check if all files are csv files
+files = ["salary.csv", "department.csv", "data.txt","employees.csv", "report.pdf"]
+for file in files:
+    if not file.endswith(".csv"):
+        print(f"Non-CSV file/s detected. Stopping the processing of further files.")
+        break # Not all files wil be printed, you can just say "Non-CSV file/s detected, stopping the processing of further files." and not print the file name. 
+else:
+    print("All files are CSV files.") # Do not pair a continue statement with an else statement, it just skips an iteration and does not exit the loop, so the else block will still execute even if a continue statement is encountered.
+
 #todo: Task - Loop through the list of days and print only the working days, skipping the weekends.
 
 days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
@@ -43,3 +62,5 @@ for email in emails:
         print(f"SQL Injection attempt detected in email: {email}. Hacker Attack!. Stopping the processing of further emails.")
         break  # Stop processing further emails due to security concern
     print(f"Processing email: {email}")
+
+    
