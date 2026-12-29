@@ -7,12 +7,25 @@ words = "python"
 for letter in reversed(words):
     print(letter) 
 
+print("==========Multiple Matcher==========")
+
 #*Multiple Matcher
 #*              Goal: Loop from 1 to 50 and print every number divisible by 3 and 5.
 #*              Focus: Combining range() with if conditions.
 
-
-
 for i in range (1, 51):
     if i % 3 == 0 and i % 5 == 0:
         print(i)
+
+#*Shopping Cart Counter
+#*              Goal: Given items = ["apple", "bread", "apple", "milk", "apple"], count how many times "apple" appears without calling .count().
+#*              Focus: Initializing a counter variable before the loop.
+
+items = ["apple", "bread", "apple", "milk", "apple"]
+appleCount = 0
+
+for item in items:
+    if item == "apple":
+        appleCount += 1
+
+print(appleCount)
