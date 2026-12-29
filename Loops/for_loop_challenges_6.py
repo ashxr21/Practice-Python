@@ -1,3 +1,5 @@
+print("=====Difficulty: Easy Challenge 3=====")
+print("==========Reverse Word Printer==========")
 #* Easy (3)
 #*      Reverse Word Printer
 #*          Goal: Given word = "python", print each letter on its own line from last to first using a for loop (no [::-1] slicing).
@@ -17,6 +19,8 @@ for i in range (1, 51):
     if i % 3 == 0 and i % 5 == 0:
         print(i)
 
+print("==========Shopping Cart Counter ")
+
 #*Shopping Cart Counter
 #*              Goal: Given items = ["apple", "bread", "apple", "milk", "apple"], count how many times "apple" appears without calling .count().
 #*              Focus: Initializing a counter variable before the loop.
@@ -29,3 +33,4 @@ for item in items:
         appleCount += 1
 
 print(appleCount)
+print("=====Difficulty: Normal Challenge 2=====")
