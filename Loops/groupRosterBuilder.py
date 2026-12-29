@@ -1,5 +1,5 @@
 
-#* Ask the user how many members are in their group, then use a for loop to collect each member's name. 
+#* Challenge 1 = Ask the user how many members are in their group, then use a for loop to collect each member's name. 
 #* Goal:
 #*      1. Read the member count and convert it to a number.
 #*      2. Loop that many times using a for loop (range(count) in Python
