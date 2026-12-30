@@ -33,4 +33,23 @@ for item in items:
         appleCount += 1
 
 print(appleCount)
+
+
 print("=====Difficulty: Normal Challenge 2=====")
+
+#*Second-Highest Score
+#*          Goal: Given scores = [78, 92, 85, 92, 64, 88], find the second-highest unique score using a for loop (no sort() or sorted()).
+
+scores = [78, 92, 85, 92, 64, 88]
+
+best = None
+second = None
+
+for score in scores:
+    if best is None or score > best:
+        second = best
+        best = score
+    elif score != best and (second is None or score > second):
+        second = score
+
+print(f"The second highest unique score is {second}")
